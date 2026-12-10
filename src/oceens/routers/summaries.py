@@ -9,6 +9,7 @@ from oceens.models import Answer, Question, Submission, Summary
 from oceens.core.dependencies import logger
 from oceens.core import check_survey_access_and_status
 from oceens.core.security import parse_rprm_formations, require_roles
+from oceens.services.llm_client import _post
 
 router = APIRouter(tags=["API"], prefix="/api")
 
